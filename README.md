@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aylin</h1>
 
-<!--
-**ayliwin/ayliwin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Python & Django Developer | AI, ML, Networking & Cybersecurity Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:aylinroshani3@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-ID">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- 🔭 Currently focused on **building secure and scalable web applications**
+- 🌱 Learning **Django, Machine Learning & AI, Networking & Security**
+- 🤝 Open to **collaborating on open-source & real-world projects**
+- 🎯 Goal: **Become a full-stack + security-aware engineer**
+- ⚡ Fun fact: *Curious about everything — always learning*
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,react,vite,js,html,css,git,github" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+- 📊 [**customer-churn-prediction**](https://github.com/ayliwin/customer-churn-prediction) — ML project predicting customer churn with Python & Random Forest
+- 📚 [**library-management-system**](https://github.com/ayliwin/library-management-system) — Modern library management app built with React & Vite
+- ☁️ [**weather-app**](https://github.com/ayliwin/weather-app) — Modern weather application built with React & Vite
