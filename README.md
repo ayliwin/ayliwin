@@ -45,6 +45,4 @@
   <img src="https://github-readme-stats.vercel.app/api?username=ayliwin&show_icons=true&theme=default" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayliwin&layout=compact&theme=default" height="160" />
 </p>
-
-
-2. 🚀 Think. Build. Innovate. Grow
+                                                  Think. Build. Innovate. Grow🚀👩‍💻
