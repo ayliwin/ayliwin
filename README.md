@@ -13,7 +13,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 💻 About Me
 
 - 🔭 Currently focused on **building secure and scalable web applications**
 - 🌱 Learning **Django, Machine Learning & AI, Networking & Security**
@@ -31,6 +31,10 @@
 
 ---
 
+<h3 align="center">Think. Build. Innovate. Grow 🚀</h3>
+
+---
+
 ## 🚀 Featured Projects
 
 - 📊 [**customer-churn-prediction**](https://github.com/ayliwin/customer-churn-prediction) — ML project predicting customer churn with Python & Random Forest
@@ -42,7 +46,5 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayliwin&show_icons=true&theme=default" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayliwin&layout=compact&theme=default" height="160" />
+  <img src="https://streak-stats.demolab.com/?user=ayliwin&theme=default" height="160" />
 </p>
-                                                  Think. Build. Innovate. Grow🚀👩‍💻
